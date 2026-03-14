@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Important Question</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#ffe6f0;
+padding-top:80px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#yes{
+background:green;
+color:white;
+}
+
+#no{
+background:red;
+color:white;
+position:absolute;
+}
+
+#meme{
+display:none;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will you marry me? 💍</h1>
+
+<button id="yes" onclick="showCat()">Yes ❤️</button>
+<button id="no">No 😅</button>
+
+<div id="meme">
+<h2>Bro really tried to press NO? 😼</h2>
+
+<img src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-side-eye.gif" width="300">
+
+<p>The cat is judging you... choose YES.</p>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", function(){
+let x = Math.random()*300;
+let y = Math.random()*200;
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+});
+
+function showCat(){
+document.getElementById("meme").style.display="block";
+}
+</script>
+
+</body>
+</html>
